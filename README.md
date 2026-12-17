@@ -1,6 +1,11 @@
 # Tribuecologi — Restyling sito
 
-Anteprima locale:
+## Demo online
+
+- **Sito (GitHub Pages):** https://lol3gg.github.io/TribuEcology/
+- **Repository:** https://github.com/lol3gg/TribuEcology
+
+## Anteprima locale
 
 ```bash
 npx serve . -l 3789
