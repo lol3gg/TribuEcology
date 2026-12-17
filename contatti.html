@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contatti | Tribuecologi</title>
+  <meta name="description" content="Uffici e logistica Tribuecologi a Urbania (PU). Telefono, email e richiesta preventivo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="images/tribu.jpg" alt="Tribuecologi" width="308" height="93" /></a>
+      <nav class="nav-desktop" aria-label="Menu principale">
+        <a href="index.html">Home</a>
+        <a href="servizi.html">Servizi</a>
+        <a href="lavori.html">Lavori</a>
+        <a href="contatti.html" class="is-active">Contatti</a>
+      </nav>
+      <a class="btn-cta" href="contatti.html">Richiedi preventivo</a>
+      <button class="nav-toggle" type="button" aria-label="Apri menu">☰</button>
+    </div>
+    <nav class="nav-mobile" aria-label="Menu mobile">
+      <a href="index.html">Home</a>
+      <a href="servizi.html">Servizi</a>
+      <a href="lavori.html">Lavori</a>
+      <a href="contatti.html">Contatti</a>
+    </nav>
+  </header>
+
+  <header class="page-hero">
+    <div class="container">
+      <span class="hero__eyebrow">Contatti</span>
+      <h1>Parliamo del tuo intervento</h1>
+      <p>Uffici e logistica a Urbania: siamo a disposizione per bonifiche, raccolta e smaltimento rifiuti.</p>
+    </div>
+  </header>
+
+  <section class="section section--alt">
+    <div class="container contact-grid">
+      <div class="contact-card">
+        <h3>TRIBUECOLOGI</h3>
+        <address>
+          <strong>Uffici e logistica</strong><br />
+          Via Porta Nuova, 100<br />
+          61049 Urbania (PU)<br /><br />
+          Telefax: <a href="tel:+390722318089">+39 0722 318089</a><br />
+          Mobile: <a href="tel:+393483339080">+39 348 3339080</a>
+        </address>
+      </div>
+      <div class="contact-card">
+        <h3>Email</h3>
+        <p><a href="mailto:tribuecologi@gmail.com">tribuecologi@gmail.com</a></p>
+        <p style="margin-top:1.5rem;color:var(--ink-muted);font-size:0.95rem">Per richieste di preventivo indica tipologia di intervento, località e tempistiche: il nostro team tecnico ti risponderà al più presto.</p>
+        <p style="margin-top:1.25rem"><a class="btn-cta" href="mailto:tribuecologi@gmail.com?subject=Richiesta%20preventivo%20Tribuecologi">Invia email</a></p>
+      </div>
+    </div>
+    <div class="container" style="margin-top:2rem">
+      <a class="map-placeholder" href="https://www.google.com/maps/search/Via+Porta+Nuova+100+Urbania+PU" target="_blank" rel="noopener noreferrer" style="text-decoration:none">
+        Apri la sede su Google Maps — Via Porta Nuova, 100, Urbania (PU)
+      </a>
+    </div>
+  </section>
+
+  <section class="section" id="preventivo">
+    <div class="container">
+      <div class="feature-row">
+        <img src="images/gen/contact-consulente.jpg" alt="" width="238" height="300" style="max-width:220px;border-radius:var(--radius-sm);box-shadow:var(--shadow);object-fit:cover" />
+        <div>
+          <span class="section__label">Preventivo</span>
+          <h2>Richiesta preventivo</h2>
+          <p>Compila il modulo e invia: un responsabile ti ricontatterà al più presto. I campi con * sono obbligatori.</p>
+          <form class="contact-form" id="form-preventivo" novalidate>
+            <label>Nome o ragione sociale *<input name="nome" required autocomplete="name" /></label>
+            <label>Indirizzo *<input name="indirizzo" required autocomplete="street-address" /></label>
+            <div class="contact-form__row">
+              <label>Città / località *<input name="citta" required /></label>
+              <label>CAP<input name="cap" maxlength="6" /></label>
+              <label>Prov.<input name="prov" maxlength="2" /></label>
+            </div>
+            <label>Email *<input name="email" type="email" required autocomplete="email" /></label>
+            <label>Persona da contattare<input name="referente" /></label>
+            <div class="contact-form__row">
+              <label>Telefono *<input name="telefono" type="tel" required autocomplete="tel" /></label>
+              <label>FAX<input name="fax" type="tel" /></label>
+            </div>
+            <label>Richiesta preventivo per:<textarea name="messaggio" rows="4"></textarea></label>
+            <button type="submit" class="btn-cta">Invia richiesta</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand-footer"><span>Tribu</span>ecologi</p>
+        <p>P.IVA 02242560411</p>
+      </div>
+      <div>
+        <h4>Collegamenti</h4>
+        <ul>
+          <li><a href="servizi.html">Servizi</a></li>
+          <li><a href="lavori.html">Lavori</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <ul>
+          <li>Contattaci per appuntamenti in sede o sul cantiere.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© Tribuecologi — Tutti i diritti riservati.</p>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.getElementById("form-preventivo")?.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const f = e.target;
+      const body = [
+        `Nome/Ragione sociale: ${f.nome.value}`,
+        `Indirizzo: ${f.indirizzo.value}`,
+        `Città: ${f.citta.value} ${f.cap.value} ${f.prov.value}`,
+        `Telefono: ${f.telefono.value}`,
+        `FAX: ${f.fax.value}`,
+        `Referente: ${f.referente.value}`,
+        "",
+        f.messaggio.value
+      ].join("\n");
+      const mail = `mailto:tribuecologi@gmail.com?subject=${encodeURIComponent("Richiesta preventivo Tribuecologi")}&body=${encodeURIComponent(body)}`;
+      window.location.href = mail;
+    });
+  </script>
+</body>
+</html>

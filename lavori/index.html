@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gallery lavori | Tribuecologi</title>
+  <meta name="description" content="Gallery bonifiche portuali, demolizioni, abbattimento alberi e recupero ferro — Tribuecologi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/main.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html"><img src="../images/tribu.jpg" alt="Tribuecologi" width="308" height="93" /></a>
+      <nav class="nav-desktop" aria-label="Menu principale">
+        <a href="../index.html">Home</a>
+        <a href="../servizi.html">Servizi</a>
+        <a href="../lavori.html" class="is-active">Lavori</a>
+        <a href="../contatti.html">Contatti</a>
+      </nav>
+      <a class="btn-cta" href="../contatti.html">Richiedi preventivo</a>
+      <button class="nav-toggle" type="button" aria-label="Apri menu">☰</button>
+    </div>
+    <nav class="nav-mobile" aria-label="Menu mobile">
+      <a href="../index.html">Home</a>
+      <a href="../servizi.html">Servizi</a>
+      <a href="../lavori.html">Lavori</a>
+      <a href="../contatti.html">Contatti</a>
+    </nav>
+  </header>
+
+  <header class="page-hero">
+    <div class="container">
+      <span class="hero__eyebrow">Gallery</span>
+      <h1>Lavori realizzati</h1>
+      <p>Bonifiche portuali, demolizioni, abbattimento alberi e recupero ferro. Seleziona una categoria e apri le foto — i video d'archivio sono disponibili per il download.</p>
+    </div>
+  </header>
+
+  <section class="gallery-layout section section--alt" data-gallery>
+    <div class="container">
+      <div class="gallery-tabs" role="tablist" aria-label="Categorie lavori">
+        <button type="button" data-gallery-tab="portuali" class="is-active">Bonifiche portuali</button>
+        <button type="button" data-gallery-tab="bonifiche">Bonifiche e demolizioni</button>
+        <button type="button" data-gallery-tab="alberi">Abbattimento alberi</button>
+        <button type="button" data-gallery-tab="ferro">Recupero ferro</button>
+      </div>
+      <div class="gallery-grid" data-gallery-grid></div>
+    </div>
+  </section>
+
+  <div id="gallery-lightbox" class="gallery-lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Anteprima lavoro">
+    <div class="gallery-lightbox__panel">
+      <div class="gallery-lightbox__head">
+        <h3 data-lb-title></h3>
+        <button type="button" class="gallery-lightbox__close" data-lb-close aria-label="Chiudi">×</button>
+      </div>
+      <div class="gallery-lightbox__stage">
+        <button type="button" class="gallery-lightbox__nav" data-lb-prev aria-label="Precedente">‹</button>
+        <img data-lb-img alt="" />
+        <video data-lb-video controls hidden playsinline></video>
+        <button type="button" class="gallery-lightbox__nav" data-lb-next aria-label="Successiva">›</button>
+      </div>
+      <div class="gallery-lightbox__foot">
+        <span data-lb-counter></span>
+        <a data-lb-download href="#" download hidden>Scarica video</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="cta-band">
+    <div class="container">
+      <h2>Vuoi un intervento simile?</h2>
+      <p>Contattaci per un preventivo su bonifiche, demolizioni o smaltimento rifiuti.</p>
+      <a class="btn-cta" href="../contatti.html">Richiedi preventivo</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>© Tribuecologi — P.IVA 02242560411</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/gallery.js?v=4"></script>
+</body>
+</html>

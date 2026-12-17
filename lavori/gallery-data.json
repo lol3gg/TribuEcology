@@ -1,0 +1,119 @@
+{
+  "categories": [
+    {
+      "id": "portuali",
+      "title": "Bonifiche portuali",
+      "slug": "index.html",
+      "items": [
+        {
+          "title": "Demolizione e Bonifica Porto di Ancona",
+          "thumb": "../images/gen/card-portuali.jpg",
+          "media": [{ "type": "video", "src": "files/Porto.flv" }]
+        },
+        {
+          "title": "Ancona: Demolizione Gru portuale",
+          "thumb": "../images/gen/hero-qualita.jpg",
+          "media": [{ "type": "video", "src": "files/gruporto.flv" }]
+        },
+        {
+          "title": "Demolizione di peschereccio porto di Cervia (RA)",
+          "thumb": "../images/gen/gallery-porto-peschereccio.jpg",
+          "media": [{ "type": "video", "src": "files/peschereccioChioggia.flv" }]
+        },
+        {
+          "title": "Demolizione di peschereccio",
+          "thumb": "../images/gen/gallery-porto-peschereccio.jpg",
+          "media": [
+            { "type": "image", "src": "../images/gen/gallery-porto-peschereccio.jpg" },
+            { "type": "image", "src": "../images/gen/card-portuali.jpg" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonifiche",
+      "title": "Bonifiche e Demolizioni",
+      "slug": "bonifiche-e-demolizioni.html",
+      "items": [
+        {
+          "title": "Demolizione hangar con recupero materiali — Aeroporto di Cervia (Ravenna)",
+          "thumb": "../images/gen/hero-qualita.jpg",
+          "media": [{ "type": "video", "src": "files/AereoportoCervia.flv" }]
+        },
+        {
+          "title": "Demolizione e recupero materiale — abitazione a Chiaravalle (AN)",
+          "thumb": "../images/gen/card-bonifiche.jpg",
+          "media": [{ "type": "video", "src": "files/DemolizioneCasaChiaravalle.flv" }]
+        },
+        {
+          "title": "Demolizione e recupero materiali — Comune di Marzocca (AN)",
+          "thumb": "../images/gen/card-edili.jpg",
+          "media": [{ "type": "video", "src": "files/marzocca.flv" }]
+        },
+        {
+          "title": "Bonifica e recupero materiali — Porto di Senigallia (AN)",
+          "thumb": "../images/gen/section-qualita.jpg",
+          "media": [
+            { "type": "image", "src": "../images/gen/section-qualita.jpg" },
+            { "type": "image", "src": "../images/gen/card-bonifiche.jpg" },
+            { "type": "image", "src": "../images/gen/hero-esperienza.jpg" }
+          ]
+        },
+        {
+          "title": "Bonifica di capannone industriale — Porto di Ancona",
+          "thumb": "../images/gen/card-industriali.jpg",
+          "media": [{ "type": "video", "src": "files/CapannoneAncona.flv" }]
+        },
+        {
+          "title": "Demolizione di capannone industriale — Comune di Numana (AN)",
+          "thumb": "../images/gen/hero-organizzazione.jpg",
+          "media": [
+            { "type": "image", "src": "../images/gen/hero-organizzazione.jpg" },
+            { "type": "image", "src": "../images/gen/card-industriali.jpg" },
+            { "type": "image", "src": "../images/gen/section-attivita.jpg" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alberi",
+      "title": "Abbattimento alberi",
+      "slug": "abbattimento-alberi.html",
+      "items": [
+        {
+          "title": "Abbattimento alberi e bonifica ambientale — Urbino",
+          "thumb": "../images/gen/card-alberi.jpg",
+          "media": [{ "type": "video", "src": "files/Demolizionealberi.flv" }]
+        }
+      ]
+    },
+    {
+      "id": "ferro",
+      "title": "Recupero ferro",
+      "slug": "recupero-ferro.html",
+      "items": [
+        {
+          "title": "Demolizione e recupero ferro — vagoni ferroviari",
+          "thumb": "../images/gen/gallery-ferro.jpg",
+          "media": [
+            { "type": "image", "src": "../images/gen/gallery-ferro.jpg" },
+            { "type": "image", "src": "../images/gen/hero-organizzazione.jpg" }
+          ]
+        },
+        {
+          "title": "Demolizione di silos — Bussi Popoli (PE)",
+          "thumb": "../images/gen/card-stoccaggio.jpg",
+          "media": [
+            { "type": "image", "src": "../images/gen/card-stoccaggio.jpg" },
+            { "type": "image", "src": "../images/gen/card-industriali.jpg" }
+          ]
+        },
+        {
+          "title": "Demolizione e recupero materiale — gru industriale Edilferro",
+          "thumb": "../images/gen/gallery-ferro.jpg",
+          "media": [{ "type": "video", "src": "files/gru.flv" }]
+        }
+      ]
+    }
+  ]
+}
